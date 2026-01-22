@@ -6,8 +6,18 @@
   <title>Peach Notes</title>
 </head>
 <body>
-  <h1>Peach Notes</h1>
-  <p>Frontend placeholder. We will wire it to Cloud Run next.</p>
+  <h1>Peach Notes 🍑</h1>
+
+  <form id="note-form">
+    <input id="note-text" type="text" placeholder="Write a note..." maxlength="200" />
+    <button type="submit">Add</button>
+  </form>
+
+  <p id="msg"></p>
+
+  <h2>Notes</h2>
+  <ul id="notes-list"></ul>
+
   <script src="app.js"></script>
 </body>
 </html>
